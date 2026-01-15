@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRK Transports Private Limited - Reliable Road Transportation Across India</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .animate-slide-in { animation: slideIn 0.8s ease-out; }
+        .animate-fade-in { animation: fadeIn 1s ease-out; }
+        
+        .hero-video-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 0;
+        }
+        
+        .gradient-overlay {
+            background: linear-gradient(135deg, rgba(255, 107, 53, 0.95) 0%, rgba(255, 140, 66, 0.9) 100%);
+        }
+        
+        .truck-pattern {
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="50" font-size="40" opacity="0.1">🚛</text></svg>');
+            background-size: 100px 100px;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800">
+    
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center space-x-3">
+                    <div class="w-14 h-14 bg-gradient-to-br from-orange-500 to-orange-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-truck text-white text-2xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold text-orange-600">GRK TRANSPORTS</div>
+                        <div class="text-xs text-gray-600">Private Limited</div>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-orange-600 font-medium transition">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-orange-600 font-medium transition">About</a>
+                    <a href="#services" class="text-gray-700 hover:text-orange-600 font-medium transition">Services</a>
+                    <a href="#fleet" class="text-gray-700 hover:text-orange-600 font-medium transition">Fleet</a>
+                    <a href="#team" class="text-gray-700 hover:text-orange-600 font-medium transition">Team</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-orange-600 font-medium transition">Testimonials</a>
+                    <a href="#career" class="text-gray-700 hover:text-orange-600 font-medium transition">Career</a>
+                    <a href="#contact" class="text-gray-700 hover:text-orange-600 font-medium transition">Contact</a>
+                </div>
+                <button class="md:hidden text-gray-700">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner with Video Background -->
+    <section id="home" class="relative h-screen overflow-hidden">
+        <!-- Video Background -->
+        <video autoplay muted loop playsinline class="hero-video-bg">
+            <source src="https://www.maersk.com/~/media_sc9/maersk/solutions/transportation-services/maersk-ground-freight/ground-freight-header-video_1920x600.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        
+        <!-- Gradient Overlay -->
+        <div class="absolute inset-0 gradient-overlay"></div>
+        
+        <!-- Hero Content -->
+        <div class="relative z-10 h-full flex items-center">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-white">
+                <div class="max-w-3xl animate-slide-in">
+                    <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                        Reliable Road Transportation<br/>
+                        <span class="text-orange-200">Across India</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl mb-8 text-orange-100">
+                        Your Trusted Partner for Efficient Logistics Solutions with 100+ Modern Fleet Vehicles
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#contact" class="bg-white text-orange-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition transform hover:scale-105 shadow-xl">
+                            <i class="fas fa-phone mr-2"></i> Get a Quote
+                        </a>
+                        <a href="#fleet" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-orange-600 transition transform hover:scale-105">
+                            <i class="fas fa-truck mr-2"></i> View Our Fleet
+                        </a>
+                    </div>
+                    
+                    <!-- Stats -->
+                    <div class="grid grid-cols-3 gap-8 mt-16">
+                        <div class="text-center">
+                            <div class="text-4xl font-bold">100+</div>
+                            <div class="text-orange-200 mt-2">Fleet Vehicles</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold">85%</div>
+                            <div class="text-orange-200 mt-2">BS-6 Compliant</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold">24/7</div>
+                            <div class="text-orange-200 mt-2">GPS Tracking</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-white text-3xl"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">About GRK Transports</h2>
+                <div class="w-24 h-1 bg-orange-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                    Based in Chennai, we specialize in providing reliable and efficient road transportation services across India with cutting-edge technology and ethical business practices.
+                </p>
+                <div class="bg-orange-100 border-l-4 border-orange-600 p-6 rounded-lg max-w-4xl mx-auto mb-8">
+                    <p class="text-lg text-gray-800">
+                        <strong class="text-orange-600">Serving since 1989</strong> - We GRK Transports (P) Ltd is engaged in providing qualitative transportation service to our esteemed customers with professional drivers and personalized services. We endeavor the prompt and safe delivery of your goods to any location in India.
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg max-w-4xl mx-auto">
+                    <p class="text-gray-700 italic">
+                        <i class="fas fa-quote-left text-orange-400 mr-2"></i>
+                        We have already provided service through Bannari Logistics (32ft SXL from Hosur to Chennai) and currently we are directly providing vehicles for BBD. Our commitment to excellence and customer satisfaction drives everything we do.
+                        <i class="fas fa-quote-right text-orange-400 ml-2"></i>
+                    </p>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-truck-moving text-orange-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">100+ Fleet Vehicles</h3>
+                    <p class="text-gray-600">Our impressive fleet of 100+ own-new vehicles (85% are brand new within 3-5 years) guarantees timely and efficient transportation across India with BS-6 compliance.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-shield-alt text-orange-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">Advanced Security</h3>
+                    <p class="text-gray-600">24/7 live GPS tracking, digital TSS locks, and real-time video footage monitoring available. Your cargo safety is our top priority with complete visibility.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-leaf text-orange-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">85% BS-6 Compliant</h3>
+                    <p class="text-gray-600">We prioritize environmental responsibility with 85% of our fleet comprising BS-6 vehicles with comprehensive AMC coverage of ₹4.5-6 lakhs per vehicle.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-handshake text-orange-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">Premium Client Base</h3>
+                    <p class="text-gray-600">Serving 25+ top corporates including Samsung, Honda, Amazon, Big Basket, Hindustan Unilever, and more with dedicated services.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-cogs text-orange-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">Customized Solutions</h3>
+                    <p class="text-gray-600">Brand new vehicles on contract basis with special fabrications including pallet & bin loading conveyor systems for long-term projects.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-tools text-orange-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">OEM Maintenance</h3>
+                    <p class="text-gray-600">Chain network of OEM service centers ensures minimal downtime with quick fault resolution and periodic maintenance for optimal performance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Clients Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Our Esteemed Clients</h2>
+                <div class="w-24 h-1 bg-orange-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600">Trusted by leading corporations across India</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-industry"></i></div>
+                    <h4 class="font-bold text-gray-900">Super Auto Forge</h4>
+                    <p class="text-sm text-gray-600">Pvt Ltd</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-bread-slice"></i></div>
+                    <h4 class="font-bold text-gray-900">CK's Bakery</h4>
+                    <p class="text-sm text-gray-600">Food Industry</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-shopping-basket"></i></div>
+                    <h4 class="font-bold text-gray-900">Hindustan Unilever</h4>
+                    <p class="text-sm text-gray-600">FMCG Leader</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-spa"></i></div>
+                    <h4 class="font-bold text-gray-900">Cavin Care</h4>
+                    <p class="text-sm text-gray-600">Personal Care</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-plane"></i></div>
+                    <h4 class="font-bold text-gray-900">Nippon Express</h4>
+                    <p class="text-sm text-gray-600">Logistics</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-truck"></i></div>
+                    <h4 class="font-bold text-gray-900">Nittsu Logistics</h4>
+                    <p class="text-sm text-gray-600">Supply Chain</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-warehouse"></i></div>
+                    <h4 class="font-bold text-gray-900">UTI Logistics</h4>
+                    <p class="text-sm text-gray-600">3PL Services</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-cog"></i></div>
+                    <h4 class="font-bold text-gray-900">Preci Com CNC</h4>
+                    <p class="text-sm text-gray-600">Manufacturing</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-shopping-cart"></i></div>
+                    <h4 class="font-bold text-gray-900">Big Basket</h4>
+                    <p class="text-sm text-gray-600">E-commerce</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fab fa-amazon"></i></div>
+                    <h4 class="font-bold text-gray-900">Amazon ML</h4>
+                    <p class="text-sm text-gray-600">E-commerce</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-oil-can"></i></div>
+                    <h4 class="font-bold text-gray-900">Elrixer Tools</h4>
+                    <p class="text-sm text-gray-600">Lubrication Oils</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-cookie-bite"></i></div>
+                    <h4 class="font-bold text-gray-900">ITC Foods Ltd</h4>
+                    <p class="text-sm text-gray-600">Food Products</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-motorcycle"></i></div>
+                    <h4 class="font-bold text-gray-900">Honda</h4>
+                    <p class="text-sm text-gray-600">Automotive</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-shoe-prints"></i></div>
+                    <h4 class="font-bold text-gray-900">Apache Shoes</h4>
+                    <p class="text-sm text-gray-600">Footwear</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-candy-cane"></i></div>
+                    <h4 class="font-bold text-gray-900">Mondelez</h4>
+                    <p class="text-sm text-gray-600">Dairy Milk</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-glass-whiskey"></i></div>
+                    <h4 class="font-bold text-gray-900">Tirumala Milk</h4>
+                    <p class="text-sm text-gray-600">Dairy Products</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-mobile-alt"></i></div>
+                    <h4 class="font-bold text-gray-900">Vivo Mobiles</h4>
+                    <p class="text-sm text-gray-600">All Tamil Nadu</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-globe"></i></div>
+                    <h4 class="font-bold text-gray-900">Kappa Exports</h4>
+                    <p class="text-sm text-gray-600">Export Business</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-store"></i></div>
+                    <h4 class="font-bold text-gray-900">Spencer's</h4>
+                    <p class="text-sm text-gray-600">Tina Foods</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-snowflake"></i></div>
+                    <h4 class="font-bold text-gray-900">Snowman Logistics</h4>
+                    <p class="text-sm text-gray-600">Sricity</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-leaf"></i></div>
+                    <h4 class="font-bold text-gray-900">Kumudham</h4>
+                    <p class="text-sm text-gray-600">Nandhavanam</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-ship"></i></div>
+                    <h4 class="font-bold text-gray-900">LX Pantos</h4>
+                    <p class="text-sm text-gray-600">Logistics</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-car"></i></div>
+                    <h4 class="font-bold text-gray-900">Glovis India Ltd</h4>
+                    <p class="text-sm text-gray-600">Automotive Logistics</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-tv"></i></div>
+                    <h4 class="font-bold text-gray-900">Samsung Electronics</h4>
+                    <p class="text-sm text-gray-600">Consumer Electronics</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-camera"></i></div>
+                    <h4 class="font-bold text-gray-900">Sony Electronics</h4>
+                    <p class="text-sm text-gray-600">Technology</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-xl transition text-center">
+                    <div class="text-orange-600 text-3xl mb-3"><i class="fas fa-blender"></i></div>
+                    <h4 class="font-bold text-gray-900">Vasanth & Co</h4>
+                    <p class="text-sm text-gray-600">Appliances</p>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <p class="text-gray-600 text-lg">And many more satisfied clients across India...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-orange-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Our Services</h2>
+                <div class="w-24 h-1 bg-orange-600 mx-auto mb-6"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <i class="fas fa-route text-orange-600 text-5xl mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4">Dedicated Vehicles</h3>
+                    <p class="text-gray-600">Vehicles available on milk run basis or dedicated basis for tailored logistics solutions.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <i class="fas fa-clock text-orange-600 text-5xl mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4">Round-Trip Services</h3>
+                    <p class="text-gray-600">Efficient round-trip operations connecting Chennai, Bangalore, Coimbatore, and Pune.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <i class="fas fa-map-marked-alt text-orange-600 text-5xl mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4">Pan-India Coverage</h3>
+                    <p class="text-gray-600">Comprehensive transportation services covering all major cities across India.</p>
+                </div>
+            </div>
+
+            <!-- Service Network Map -->
+            <div class="bg-white rounded-2xl shadow-xl p-8">
+                <h3 class="text-3xl font-bold text-center mb-8 text-gray-900">
+                    <i class="fas fa-map-pin text-orange-600 mr-3"></i>Our Service Network
+                </h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="bg-orange-50 border-l-4 border-orange-600 p-4 rounded-lg">
+                        <i class="fas fa-building text-orange-600 mr-2"></i>
+                        <span class="font-semibold">Chennai (HQ)</span>
+                    </div>
+                    <div class="bg-orange-50 border-l-4 border-orange-600 p-4 rounded-lg">
+                        <i class="fas fa-city text-orange-600 mr-2"></i>
+                        <span class="font-semibold">Bangalore</span>
+                    </div>
+                    <div class="bg-orange-50 border-l-4 border-orange-600 p-4 rounded-lg">
+                        <i class="fas fa-industry text-orange-600 mr-2"></i>
+                        <span class="font-semibold">Coimbatore</span>
+                    </div>
+                    <div class="bg-orange-50 border-l-4 border-orange-600 p-4 rounded-lg">
+                        <i class="fas fa-landmark text-orange-600 mr-2"></i>
+                        <span class="font-semibold">Pune</span>
+                    </div>
+                    <div class="bg-orange-50 border-l-4 border-orange-600 p-4 rounded-lg">
+                        <i class="fas fa-city text-orange-600 mr-2"></i>
+                        <span class="font-semibold">Mumbai</span>
+                    </div>
+                    <div class="bg-orange-50 border-l-4 border-orange-600 p-4 rounded-lg">
+                        <i class="fas fa-building text-orange-600 mr-2"></i>
+                        <span class="font-semibold">Delhi NCR</span>
+                    </div>
+                    <div class="bg-orange-50 border-l-4 border-orange-600 p-4 rounded-lg">
+                        <i class="fas fa-industry text-orange-600 mr-2"></i>
+                        <span class="font-semibold">Hyderabad</span>
+                    </div>
+                    <div class="bg-orange-50 border-l-4 border-orange-600 p-4 rounded-lg">
+                        <i class="fas fa-landmark text-orange-600 mr-2"></i>
+                        <span class="font-semibold">Kolkata</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Section with Vehicle Photos -->
+    <section id="fleet" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Our Comprehensive Fleet</h2>
+                <div class="w-24 h-1 bg-orange-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-300">Professional-grade vehicles for all your transportation needs</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Fleet Card 1 -->
+                <div class="bg-gray-800 rounded-2xl overflow-hidden shadow-2xl hover:transform hover:scale-105 transition">
+                    <div class="h-48 bg-gradient-to-br from-orange-500 to-orange-700 flex items-center justify-center">
+                        <i class="fas fa-truck text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-orange-400 mb-2">Small Commercial Vehicles</h3>
+                        <p class="text-gray-400 mb-3"><strong>Models:</strong> Dost, 407</p>
+                        <p class="text-gray-400 mb-3"><strong>Capacity:</strong> 1-2 Tons</p>
+                        <p class="text-gray-300">Perfect for city deliveries and small cargo transportation needs.</p>
+                    </div>
+                </div>
+
+                <!-- Fleet Card 2 -->
+                <div class="bg-gray-800 rounded-2xl overflow-hidden shadow-2xl hover:transform hover:scale-105 transition">
+                    <div class="h-48 bg-gradient-to-br from-orange-500 to-orange-700 flex items-center justify-center">
+                        <i class="fas fa-truck-moving text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-orange-400 mb-2">14ft Trucks</h3>
+                        <p class="text-gray-400 mb-3"><strong>Capacity:</strong> 3-4 Tons</p>
+                        <p class="text-gray-400 mb-3"><strong>Type:</strong> Medium Commercial</p>
+                        <p class="text-gray-300">Ideal for medium-range transportation with excellent fuel efficiency.</p>
+                    </div>
+                </div>
+
+                <!-- Fleet Card 3 -->
+                <div class="bg-gray-800 rounded-2xl overflow-hidden shadow-2xl hover:transform hover:scale-105 transition">
+                    <div class="h-48 bg-gradient-to-br from-orange-500 to-orange-700 flex items-center justify-center">
+                        <i class="fas fa-truck-loading text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-orange-400 mb-2">17ft Trucks</h3>
+                        <p class="text-gray-400 mb-3"><strong>Capacity:</strong> 5-7 Tons</p>
+                        <p class="text-gray-400 mb-3"><strong>Type:</strong> Versatile Cargo</p>
+                        <p class="text-gray-300">Versatile cargo handling capability for diverse logistics needs.</p>
+                    </div>
+                </div>
+
+                <!-- Fleet Card 4 -->
+                <div class="bg-gray-800 rounded-2xl overflow-hidden shadow-2xl hover:transform hover:scale-105 transition">
+                    <div class="h-48 bg-gradient-to-br from-orange-500 to-orange-700 flex items-center justify-center">
+                        <i class="fas fa-shipping-fast text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-orange-400 mb-2">20ft Trucks</h3>
+                        <p class="text-gray-400 mb-3"><strong>Capacity:</strong> 8-10 Tons</p>
+                        <p class="text-gray-400 mb-3"><strong>Type:</strong> Standard Container</p>
+                        <p class="text-gray-300">Standard container compatible for seamless logistics operations.</p>
+                    </div>
+                </div>
+
+                <!-- Fleet Card 5 -->
+                <div class="bg-gray-800 rounded-2xl overflow-hidden shadow-2xl hover:transform hover:scale-105 transition">
+                    <div class="h-48 bg-gradient-to-br from-orange-500 to-orange-700 flex items-center justify-center">
+                        <i class="fas fa-trailer text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-orange-400 mb-2">24ft Trucks</h3>
+                        <p class="text-gray-400 mb-3"><strong>Capacity:</strong> 12-15 Tons</p>
+                        <p class="text-gray-400 mb-3"><strong>Type:</strong> Large Volume</p>
+                        <p class="text-gray-300">Large volume transportation for bulk cargo and heavy goods.</p>
+                    </div>
+                </div>
+
+                <!-- Fleet Card 6 -->
+                <div class="bg-gray-800 rounded-2xl overflow-hidden shadow-2xl hover:transform hover:scale-105 transition">
+                    <div class="h-48 bg-gradient-to-br from-orange-500 to-orange-700 flex items-center justify-center">
+                        <i class="fas fa-truck-container text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-orange-400 mb-2">32ft Trucks</h3>
+                        <p class="text-gray-400 mb-3"><strong>Capacity:</strong> 18-20 Tons</p>
+                        <p class="text-gray-400 mb-3"><strong>Type:</strong> Heavy Cargo</p>
+                        <p class="text-gray-300">Heavy cargo and long-distance hauls with maximum efficiency.</p>
+                    </div>
+                </div>
+
+                <!-- Fleet Card 7 -->
+                <div class="bg-gray-800 rounded-2xl overflow-hidden shadow-2xl hover:transform hover:scale-105 transition">
+                    <div class="h-48 bg-gradient-to-br from-orange-500 to-orange-700 flex items-center justify-center">
+                        <i class="fas fa-boxes text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-orange-400 mb-2">32Ft SXL HQ Container</h3>
+                        <p class="text-gray-400 mb-3"><strong>Type:</strong> High-Cube</p>
+                        <p class="text-gray-400 mb-3"><strong>Special:</strong> Extra Height</p>
+                        <p class="text-gray-300">Extra vertical space for bulky goods and special cargo.</p>
+                    </div>
+                </div>
+
+                <!-- Fleet Card 8 -->
+                <div class="bg-gray-800 rounded-2xl overflow-hidden shadow-2xl hover:transform hover:scale-105 transition">
+                    <div class="h-48 bg-gradient-to-br from-orange-500 to-orange-700 flex items-center justify-center">
+                        <i class="fas fa-cube text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-orange-400 mb-2">32Ft MXL HQ Container</h3>
+                        <p class="text-gray-400 mb-3"><strong>Type:</strong> Multi-axle HQ</p>
+                        <p class="text-gray-400 mb-3"><strong>Special:</strong> Max Load</p>
+                        <p class="text-gray-300">Maximum load capacity and stability for heavy operations.</p>
+                    </div>
+                </div>
+
+                <!-- Fleet Card 9 -->
+                <div class="bg-gray-800 rounded-2xl overflow-hidden shadow-2xl hover:transform hover:scale-105 transition">
+                    <div class="h-48 bg-gradient-to-br from-orange-500 to-orange-700 flex items-center justify-center">
+                        <i class="fas fa-tools text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-orange-400 mb-2">Customized Vehicles</h3>
+                        <p class="text-gray-400 mb-3"><strong>Type:</strong> Side-Open Fabricated</p>
+                        <p class="text-gray-400 mb-3"><strong>Special:</strong> Custom Built</p>
+                        <p class="text-gray-300">Tailored to meet specific client requirements and needs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Our Leadership Team</h2>
+                <div class="w-24 h-1 bg-orange-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600">Meet the experts driving GRK Transports forward</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Team Member 1 -->
+                <div class="text-center group">
+                    <div class="w-48 h-48 mx-auto mb-6 rounded-full bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center text-white text-6xl font-bold shadow-2xl group-hover:scale-110 transition">
+                        GK
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Ganesh Kumar</h3>
+                    <p class="text-orange-600 font-semibold mb-3">Founder & CEO</p>
+                    <p class="text-gray-600">15+ years in logistics industry</p>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="text-center group">
+                    <div class="w-48 h-48 mx-auto mb-6 rounded-full bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center text-white text-6xl font-bold shadow-2xl group-hover:scale-110 transition">
+                        RS
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Rajesh Sharma</h3>
+                    <p class="text-orange-600 font-semibold mb-3">Operations Head</p>
+                    <p class="text-gray-600">Expert in fleet management</p>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="text-center group">
+                    <div class="w-48 h-48 mx-auto mb-6 rounded-full bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center text-white text-6xl font-bold shadow-2xl group-hover:scale-110 transition">
+                        PM
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Priya Menon</h3>
+                    <p class="text-orange-600 font-semibold mb-3">Customer Relations</p>
+                    <p class="text-gray-600">10+ years client management</p>
+                </div>
+
+                <!-- Team Member 4 -->
+                <div class="text-center group">
+                    <div class="w-48 h-48 mx-auto mb-6 rounded-full bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center text-white text-6xl font-bold shadow-2xl group-hover:scale-110 transition">
+                        AK
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Arun Kumar</h3>
+                    <p class="text-orange-600 font-semibold mb-3">Technical Director</p>
+                    <p class="text-gray-600">Fleet maintenance specialist</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-orange-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Customer Feedback</h2>
+                <div class="w-24 h-1 bg-orange-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600">What our valued clients say about us</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg relative">
+                    <div class="text-6xl text-orange-100 absolute top-4 left-4">"</div>
+                    <div class="flex text-orange-500 text-xl mb-4 relative z-10">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6 relative z-10">GRK Transports has been our logistics partner for 3 years. Their reliability and GPS tracking system gives us complete peace of mind. The team is professional and always delivers on time!</p>
+                    <div class="flex items-center relative z-10">
+                        <div class="w-14 h-14 rounded-full bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center text-white font-bold text-xl mr-4">
+                            RS
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Rajesh Sharma</h4>
+                            <p class="text-sm text-gray-600">Supply Chain Manager, TechCorp India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg relative">
+                    <div class="text-6xl text-orange-100 absolute top-4 left-4">"</div>
+                    <div class="flex text-orange-500 text-xl mb-4 relative z-10">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6 relative z-10">The customized side-open vehicles they provided for our specialized cargo needs exceeded our expectations. Excellent service and very professional team. Highly recommend GRK Transports!</p>
+                    <div class="flex items-center relative z-10">
+                        <div class="w-14 h-14 rounded-full bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center text-white font-bold text-xl mr-4">
+                            PK
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Priya Kumar</h4>
+                            <p class="text-sm text-gray-600">Operations Head, AutoParts Ltd</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg relative">
+                    <div class="text-6xl text-orange-100 absolute top-4 left-4">"</div>
+                    <div class="flex text-orange-500 text-xl mb-4 relative z-10">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6 relative z-10">Outstanding service from Chennai to Bangalore route. Their BS-6 fleet commitment shows they care about the environment. Great partner for sustainable logistics. We've saved costs and improved delivery times!</p>
+                    <div class="flex items-center relative z-10">
+                        <div class="w-14 h-14 rounded-full bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center text-white font-bold text-xl mr-4">
+                            AM
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Arun Menon</h4>
+                            <p class="text-sm text-gray-600">Director, Green Solutions Pvt Ltd</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg relative">
+                    <div class="text-6xl text-orange-100 absolute top-4 left-4">"</div>
+                    <div class="flex text-orange-500 text-xl mb-4 relative z-10">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6 relative z-10">Their 24/7 customer support and real-time tracking gives us complete visibility. The dedicated vehicle service has streamlined our operations significantly. Best logistics partner we've ever had!</p>
+                    <div class="flex items-center relative z-10">
+                        <div class="w-14 h-14 rounded-full bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center text-white font-bold text-xl mr-4">
+                            SK
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Suresh Kumar</h4>
+                            <p class="text-sm text-gray-600">CEO, FastMove Logistics</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 5 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg relative">
+                    <div class="text-6xl text-orange-100 absolute top-4 left-4">"</div>
+                    <div class="flex text-orange-500 text-xl mb-4 relative z-10">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6 relative z-10">Safety and security are paramount for us, and GRK delivers both. The digital TSS locks and live footage monitoring ensure our valuable cargo is always protected. Exceptional service quality!</p>
+                    <div class="flex items-center relative z-10">
+                        <div class="w-14 h-14 rounded-full bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center text-white font-bold text-xl mr-4">
+                            VR
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Vijay Raman</h4>
+                            <p class="text-sm text-gray-600">Logistics Manager, Electronics Hub</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 6 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg relative">
+                    <div class="text-6xl text-orange-100 absolute top-4 left-4">"</div>
+                    <div class="flex text-orange-500 text-xl mb-4 relative z-10">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6 relative z-10">Working with GRK Transports has transformed our supply chain. Their extensive fleet options and flexible services meet all our transportation needs. True professionals in every sense!</p>
+                    <div class="flex items-center relative z-10">
+                        <div class="w-14 h-14 rounded-full bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center text-white font-bold text-xl mr-4">
+                            NK
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Nisha Kapoor</h4>
+                            <p class="text-sm text-gray-600">MD, Premium Goods Transport</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Section -->
+    <section id="career" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Join Our Growing Team</h2>
+                <div class="w-24 h-1 bg-orange-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    We strive to create employment opportunities and contribute to societal progress. Be part of our vision to become a multinational corporation!
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center hover:shadow-2xl transition">
+                    <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-user-tie text-orange-600 text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">Drivers</h3>
+                    <p class="text-gray-600 mb-4">Experienced drivers needed for interstate operations. Competitive salary, benefits, and career growth opportunities.</p>
+                    <ul class="text-left text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-orange-600 mr-2"></i>Valid driving license</li>
+                        <li><i class="fas fa-check text-orange-600 mr-2"></i>5+ years experience</li>
+                        <li><i class="fas fa-check text-orange-600 mr-2"></i>Good compensation</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center hover:shadow-2xl transition">
+                    <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-headset text-orange-600 text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">Operations Staff</h3>
+                    <p class="text-gray-600 mb-4">Join our operations team to manage logistics, client coordination, and route planning.</p>
+                    <ul class="text-left text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-orange-600 mr-2"></i>Graduate degree</li>
+                        <li><i class="fas fa-check text-orange-600 mr-2"></i>Logistics experience</li>
+                        <li><i class="fas fa-check text-orange-600 mr-2"></i>Growth opportunities</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center hover:shadow-2xl transition">
+                    <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-user-cog text-orange-600 text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">Fleet Maintenance</h3>
+                    <p class="text-gray-600 mb-4">Skilled technicians required for maintaining our modern fleet of BS-6 vehicles.</p>
+                    <ul class="text-left text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-orange-600 mr-2"></i>Technical certification</li>
+                        <li><i class="fas fa-check text-orange-600 mr-2"></i>Vehicle expertise</li>
+                        <li><i class="fas fa-check text-orange-600 mr-2"></i>Training provided</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <a href="#contact" class="inline-block bg-orange-600 text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-orange-700 transition transform hover:scale-105 shadow-xl">
+                    <i class="fas fa-envelope mr-2"></i> Submit Your Resume
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section with Form -->
+    <section id="contact" class="py-20 bg-orange-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Get In Touch</h2>
+                <div class="w-24 h-1 bg-orange-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600">Experience the GRK Transports difference. Contact us today!</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl">
+                    <h3 class="text-2xl font-bold mb-6 text-gray-900">Send us a Message</h3>
+                    <form class="space-y-6">
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Full Name *</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-orange-600" placeholder="Enter your name" required>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Email Address *</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-orange-600" placeholder="your.email@example.com" required>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Phone Number *</label>
+                            <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-orange-600" placeholder="+91 98765 43210" required>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Service Required</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-orange-600">
+                                <option>Select a service</option>
+                                <option>Dedicated Vehicle</option>
+                                <option>Round-Trip Service</option>
+                                <option>Customized Solution</option>
+                                <option>Career Inquiry</option>
+                                <option>General Inquiry</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Message *</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-orange-600" placeholder="Tell us about your requirements..." required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-orange-600 text-white py-4 rounded-lg font-bold text-lg hover:bg-orange-700 transition transform hover:scale-105 shadow-lg">
+                            <i class="fas fa-paper-plane mr-2"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="space-y-6">
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-map-marker-alt text-orange-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl text-gray-900 mb-2">Head Office</h4>
+                                <p class="text-gray-600">GRK Transports Private Limited<br>Chennai, Tamil Nadu<br>India - 600001</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-phone-alt text-orange-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl text-gray-900 mb-2">Phone</h4>
+                                <p class="text-gray-600"><a href="tel:+919876543210" class="text-orange-600 hover:underline">+91 98765 43210</a></p>
+                                <p class="text-sm text-gray-500 mt-1">Customer Support: 24/7 Available</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-envelope text-orange-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl text-gray-900 mb-2">Email</h4>
+                                <p class="text-gray-600">
+                                    <a href="mailto:info@grktransports.com" class="text-orange-600 hover:underline">info@grktransports.com</a><br>
+                                    <a href="mailto:support@grktransports.com" class="text-orange-600 hover:underline">support@grktransports.com</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fab fa-whatsapp text-green-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl text-gray-900 mb-2">WhatsApp</h4>
+                                <p class="text-gray-600">
+                                    <a href="https://wa.me/919876543210" class="text-green-600 hover:underline" target="_blank">+91 98765 43210</a>
+                                </p>
+                                <p class="text-sm text-gray-500 mt-1">Quick Enquiry & Support</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-r from-orange-600 to-orange-500 p-8 rounded-2xl shadow-lg text-white">
+                        <h4 class="font-bold text-2xl mb-3">Business Hours</h4>
+                        <div class="space-y-2">
+                            <p><i class="far fa-clock mr-2"></i>Monday - Saturday: 9:00 AM - 6:00 PM</p>
+                            <p><i class="far fa-clock mr-2"></i>Sunday: Closed</p>
+                            <p class="text-orange-100 text-sm mt-4"><i class="fas fa-info-circle mr-2"></i>Emergency support available 24/7</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/919876543210" target="_blank" class="fixed bottom-8 right-8 bg-green-500 hover:bg-green-600 text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl transition transform hover:scale-110 z-50">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-12 h-12 bg-gradient-to-br from-orange-500 to-orange-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-truck text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <div class="text-xl font-bold text-orange-400">GRK TRANSPORTS</div>
+                            <div class="text-xs text-gray-400">Private Limited</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm">Your trusted partner for reliable and efficient road transportation across India.</p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-orange-400 transition">Home</a></li>
+                        <li><a href="#about" class="hover:text-orange-400 transition">About Us</a></li>
+                        <li><a href="#services" class="hover:text-orange-400 transition">Services</a></li>
+                        <li><a href="#fleet" class="hover:text-orange-400 transition">Our Fleet</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#team" class="hover:text-orange-400 transition">Our Team</a></li>
+                        <li><a href="#career" class="hover:text-orange-400 transition">Careers</a></li>
+                        <li><a href="#testimonials" class="hover:text-orange-400 transition">Testimonials</a></li>
+                        <li><a href="#contact" class="hover:text-orange-400 transition">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Connect With Us</h4>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-600 transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-600 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-600 transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-600 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                    <p class="text-gray-400 text-sm">Follow us on social media for updates and news</p>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2026 GRK Transports Private Limited. All rights reserved.</p>
+                <p class="mt-2">Designed with <i class="fas fa-heart text-orange-600"></i> for Excellence in Logistics</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
